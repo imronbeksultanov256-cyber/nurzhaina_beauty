@@ -300,20 +300,7 @@ window.NB = (function () {
     }
   ];
 
-  const VIDEO_REVIEWS = [
-    {
-      title: 'Отзыв Татьяны',
-      note: 'Удаление старого перманента бровей',
-      src: 'assets/video/reviews/review-tatyana.mp4',
-      poster: 'assets/video/reviews/review-tatyana.jpg'
-    },
-    {
-      title: 'Отзыв Алёны',
-      note: 'Удаление старого перманента бровей',
-      src: 'assets/video/reviews/review-alena.mp4',
-      poster: 'assets/video/reviews/review-alena.jpg'
-    }
-  ];
+  const VIDEO_REVIEWS = [];
 
   /* ---------- форма ----------
      Если указать URL (например, Formspree / собственный backend),
