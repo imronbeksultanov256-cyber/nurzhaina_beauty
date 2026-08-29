@@ -1036,3 +1036,12 @@ body{background:var(--ivory);color:var(--text)}
   .btn-row{gap:12px}
   .reel{flex:1 1 46%;max-width:none}
 }
+
+/* ---- Подвал: ровные колонки на планшете/телефоне (логотип на всю ширину) ---- */
+@media (max-width:1024px){
+  .footer-grid > div:first-child{grid-column:1/-1;margin-bottom:4px}
+}
+@media (max-width:560px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
+  .footer-tag{margin-top:16px}
+}
