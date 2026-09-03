@@ -1045,3 +1045,38 @@ body{background:var(--ivory);color:var(--text)}
   .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}
   .footer-tag{margin-top:16px}
 }
+
+/* ============================================================
+   ✦ Как нас найти — карта + видео-маршрут
+   ============================================================ */
+.findus{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.82fr);gap:clamp(16px,2vw,26px);align-items:stretch}
+.findus__map{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md);min-height:clamp(340px,44vw,520px);border:1px solid var(--line-soft)}
+.map__leaflet{position:absolute;inset:0;width:100%;height:100%;background:var(--milk);z-index:0}
+.findus__map .map__badge{z-index:500;border-radius:var(--r-md);box-shadow:var(--sh-sm);background:rgba(255,255,255,.94);border:1px solid var(--rose-soft)}
+.findus__map .map__badge b{color:var(--rose-deep);font-family:var(--serif)}
+.findus__video{position:relative;border:0;padding:0;margin:0;background:none;cursor:pointer;display:block;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-md)}
+.findus__video .ratio{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;border-radius:0}
+.findus__video .reel__cap{z-index:3}
+
+/* фирменная метка NURZHANA BEAUTY на карте */
+.nbpin-wrap{background:none!important;border:0!important}
+.nbpin{position:relative;width:42px;height:42px}
+.nbpin i{position:absolute;inset:0;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,#E6ABB0 0%,#C77C8A 55%,#BE9457 100%);border:2px solid #fff;box-shadow:0 8px 18px rgba(110,60,75,.5)}
+.nbpin b{position:absolute;left:0;right:0;top:8px;text-align:center;color:#fff;font-family:var(--display);font-weight:600;font-size:14px;line-height:1;z-index:2;letter-spacing:.02em}
+.nbpin__pulse{position:absolute;left:50%;top:44%;width:18px;height:18px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(193,112,126,.5);z-index:-1;animation:nbpulse 2.4s ease-out infinite}
+@keyframes nbpulse{0%{box-shadow:0 0 0 0 rgba(193,112,126,.45)}70%{box-shadow:0 0 0 20px rgba(193,112,126,0)}100%{box-shadow:0 0 0 0 rgba(193,112,126,0)}}
+@media (prefers-reduced-motion:reduce){.nbpin__pulse{animation:none}}
+
+/* Leaflet поверх — попап и контролы в стиле сайта */
+.leaflet-container{font-family:var(--sans)}
+.leaflet-popup-content{font-size:13px;line-height:1.5;color:var(--text)}
+.leaflet-popup-content b{font-family:var(--serif);font-weight:500;font-size:15px}
+.leaflet-bar a{color:var(--ink)}
+
+@media (max-width:860px){
+  .findus{grid-template-columns:1fr}
+  .findus__map{min-height:300px}
+  .findus__video{max-width:320px;margin-inline:auto}
+  .findus__video .ratio{position:relative;inset:auto;height:auto;aspect-ratio:9/16}
+}
+.map__fallback{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--rose-deep);font-size:12px;letter-spacing:.16em;text-transform:uppercase;line-height:1.8}

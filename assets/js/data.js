@@ -16,12 +16,12 @@ window.NB = (function () {
     instagramReviews: 'https://www.instagram.com/stories/highlights/17963641731058239/',
     // Раздел «Результаты» — сторис-хайлайт «Результат» в Instagram.
     instagramResults: 'https://www.instagram.com/stories/highlights/18050631842189216/',
-    // Адрес пока не предоставлен текстом — на карте показан город.
-    // Когда появится точка: впишите координаты, и карта встанет на неё.
-    address: null,
-    mapLat: null,
-    mapLng: null,
-    mapEmbed: null // либо вставьте готовый iframe-код Google Maps / 2ГИС
+    // Адрес и координаты салона (БЦ «FORT»).
+    address: 'ул. Абдумомунова, 221 (БЦ «FORT»), 2 этаж, каб. 6',
+    mapLat: 42.880336,
+    mapLng: 74.594844,
+    map2gis: 'https://2gis.kg/bishkek/firm/70000001047950174',
+    mapEmbed: null
   };
 
   /* ---------- шаблоны сообщений WhatsApp ---------- */
@@ -125,7 +125,7 @@ window.NB = (function () {
     },
     {
       id: 'uhod',
-      img: 'assets/img/procedures/uhod.jpg',
+      img: 'assets/img/main/facial.jpg',
       cat: 'Уход за кожей',
       title: 'Уход за кожей',
       short:
