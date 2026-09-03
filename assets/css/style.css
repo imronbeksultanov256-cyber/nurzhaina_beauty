@@ -934,9 +934,15 @@ body{background:var(--ivory);color:var(--text)}
 .gal__i:hover > .ratio,.gal__i:hover .card__media{box-shadow:var(--sh-md);transform:translateY(-4px)}
 .gal--2{max-width:860px}
 
-/* ---- ВИДЕО / reels: по центру, крупные, розовый play ---- */
-.reels{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,1.8vw,26px)}
-.reel{flex:1 1 200px;max-width:270px}
+/* ---- ВИДЕО / reels: лента из одинаковых роликов, можно листать (свайп) ---- */
+.reels{
+  display:flex;flex-wrap:nowrap;gap:clamp(12px,1.6vw,20px);
+  overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;padding:2px 2px 10px;scroll-padding-inline:var(--gut);
+  justify-content:safe center;
+}
+.reels::-webkit-scrollbar{display:none}
+.reels > .reel{flex:0 0 auto;width:clamp(180px,21vw,215px);max-width:none;scroll-snap-align:center}
 .reel > .ratio{box-shadow:var(--sh-sm);transition:box-shadow .5s var(--ease),transform .5s var(--ease)}
 .reel:hover > .ratio{box-shadow:var(--sh-md);transform:translateY(-4px)}
 .play{background:var(--grad-rose-deep);border:0;box-shadow:var(--sh-md)}
@@ -1034,7 +1040,7 @@ body{background:var(--ivory);color:var(--text)}
   .hero .display{font-size:clamp(42px,13vw,60px)}
   .btn{width:100%}
   .btn-row{gap:12px}
-  .reel{flex:1 1 46%;max-width:none}
+  .reels > .reel{width:clamp(200px,62vw,240px)}
 }
 
 /* ---- Подвал: ровные колонки на планшете/телефоне (логотип на всю ширину) ---- */
